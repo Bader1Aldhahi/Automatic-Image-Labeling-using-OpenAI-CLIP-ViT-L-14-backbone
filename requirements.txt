@@ -1,0 +1,8 @@
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+git+https://github.com/openai/CLIP.git
+pillow>=9.0.0
+numpy>=1.23.0
+pandas>=2.0.0
+matplotlib>=3.7.0
